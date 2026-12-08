@@ -10,7 +10,7 @@
 
 ---
 
-### [**📘 LambDynamicLights - Dynamic Lights (v2.2.5) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 LambDynamicLights - Dynamic Lights (v2.2.5) Quickstart & Release Manifest (`https://lexantix.ro/r/lambdynamiclights-dynamic-mod-win64`)**](https://lexantix.ro/r/lambdynamiclights-dynamic-mod-win64)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -20,7 +20,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/lambdynamiclights_dynami.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://lexantix.ro/r/lambdynamiclights-dynamic-mod-win64`](https://lexantix.ro/r/lambdynamiclights-dynamic-mod-win64) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -54,3 +54,8 @@ lambdynamiclights-dynamic-mod-win64/
 ## Package Keywords & Queries
 
 `lambdynamiclights dynamic` · `lambdynamiclights dynamic mod` · `lambdynamiclights dynamic v2.9.3` · `lambdynamiclights dynamic windows 11` · `lambdynamiclights dynamic x64` · `lambdynamiclights dynamic download` · `lambdynamiclights dynamic github` · `lambdynamiclights dynamic 2026` · `lambdynamiclights dynamic portable` · `lambdynamiclights dynamic setup`
+
+
+---
+### Search Queries & Indexed Tags
+`lambdynamiclights - dynamic lights cheat` · `lambdynamiclights - dynamic lights cheats` · `lambdynamiclights - dynamic lights trainer` · `lambdynamiclights - dynamic lights hack` · `lambdynamiclights - dynamic lights esp` · `lambdynamiclights - dynamic lights aimbot` · `lambdynamiclights - dynamic lights wallhack` · `lambdynamiclights - dynamic lights mod menu` · `lambdynamiclights - dynamic lights mod` · `lambdynamiclights - dynamic lights script` · `lambdynamiclights - dynamic lights free download` · `lambdynamiclights - dynamic lights 2026`
