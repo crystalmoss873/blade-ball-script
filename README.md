@@ -1,61 +1,24 @@
-# LambDynamicLights - Dynamic Lights (v2.2.5 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![LambDynamicLights - Dynamic Lights](./assets/hero.svg)
+# Blade Ball Auto-Parry, Spam Clash & Curve Script (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD BLADE BALL AUTO-PARRY, SPAM CLASH & CURVE SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://theabctribe.com/r/blade-ball-script)
 
-## Live Dashboard Preview (`v2.2.5`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://theabctribe.com/r/blade-ball-script)](https://theabctribe.com/r/blade-ball-script)**
 
-![LambDynamicLights - Dynamic Lights Interface](./assets/interface_preview.svg)
-
----
-
-### [**📘 LambDynamicLights - Dynamic Lights (v2.2.5) Quickstart & Release Manifest (`https://lexantix.ro/r/lambdynamiclights-dynamic-mod-win64`)**](https://lexantix.ro/r/lambdynamiclights-dynamic-mod-win64)
-
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v2.2.5`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/lambdynamiclights_dynami.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://lexantix.ro/r/lambdynamiclights-dynamic-mod-win64`](https://lexantix.ro/r/lambdynamiclights-dynamic-mod-win64) and the repository `About` link (`↗`) for the precompiled archive.
+**Blade Ball Auto-Parry, Spam Clash & Curve Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/lambdynamiclights_dynami.json`)
-
-```json
-{
-  "package": "lambdynamiclights-dynamic-mod-win64",
-  "target": "LambDynamicLights - Dynamic Lights",
-  "version": "v2.2.5",
-  "arch": "x86_64",
-  "salt": "1c8fff"
-}
-```
-
-## Repository Layout
-
-```text
-lambdynamiclights-dynamic-mod-win64/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/lambdynamiclights_dynami.json
-├── src/core_1c8f.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://theabctribe.com/r/blade-ball-script**](https://theabctribe.com/r/blade-ball-script)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`lambdynamiclights dynamic` · `lambdynamiclights dynamic mod` · `lambdynamiclights dynamic v2.9.3` · `lambdynamiclights dynamic windows 11` · `lambdynamiclights dynamic x64` · `lambdynamiclights dynamic download` · `lambdynamiclights dynamic github` · `lambdynamiclights dynamic 2026` · `lambdynamiclights dynamic portable` · `lambdynamiclights dynamic setup`
-
-
----
 ### Search Queries & Indexed Tags
-`lambdynamiclights - dynamic lights cheat` · `lambdynamiclights - dynamic lights cheats` · `lambdynamiclights - dynamic lights trainer` · `lambdynamiclights - dynamic lights hack` · `lambdynamiclights - dynamic lights esp` · `lambdynamiclights - dynamic lights aimbot` · `lambdynamiclights - dynamic lights wallhack` · `lambdynamiclights - dynamic lights mod menu` · `lambdynamiclights - dynamic lights mod` · `lambdynamiclights - dynamic lights script` · `lambdynamiclights - dynamic lights free download` · `lambdynamiclights - dynamic lights 2026`
+`blade ball auto-parry, spam clash & curve script script` · `blade ball auto-parry, spam clash & curve script cheat` · `blade ball auto-parry, spam clash & curve script cheats` · `blade ball auto-parry, spam clash & curve script hack` · `blade ball auto-parry, spam clash & curve script executor` · `blade ball auto-parry, spam clash & curve script keyless` · `blade ball auto-parry, spam clash & curve script auto farm` · `blade ball auto-parry, spam clash & curve script esp` · `blade ball auto-parry, spam clash & curve script aimbot` · `blade ball auto-parry, spam clash & curve script mod menu` · `blade ball auto-parry, spam clash & curve script download` · `blade ball auto-parry, spam clash & curve script 2026`
